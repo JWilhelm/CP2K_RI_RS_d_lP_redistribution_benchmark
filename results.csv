@@ -1,0 +1,22 @@
+system,version,mpi_ranks,threads_per_rank,finished,total_energy_hartree,wall_time_s,peak_memory_of_one_rank_kB
+TiO2,before,1,32,no (stops after the integration of 5669 s),,,
+TiO2,after,1,32,yes,-358.655969854697389,5909.2,73183076
+TiO2,before,4,4,yes,-358.655995148210764,2725.5,25169104
+TiO2,before (first run),4,4,yes,-358.655995148210764,2541.8,
+TiO2,after,4,4,yes,-358.655995148210764,2698.7,19178832
+Si,after,1,4,yes,-7.894448905076992,1009.449,
+Si,after,4,1,yes,-7.894449234201658,905.278,
+Si,before,1,4,yes,-7.894448905076956,977.783,
+Si,before,4,1,yes,-7.894449234201658,900.762,
+Si_groups 1x1,after,4,1,yes,-7.888825139087878,46.749,
+Si_groups 1x4,after,4,1,yes,-7.888825139087881,63.407,
+Si_groups 2x2,after,4,1,yes,-7.888825139085103,59.565,
+Si_groups 4x1,after,4,1,yes,-7.888825139094125,64.963,
+Si_groups 1x1,before,4,1,yes,-7.888825139087878,48.046,
+Si_groups 1x4,before,4,1,yes,-7.888825139087881,59.998,
+Si_groups 2x2,before,4,1,yes,-7.888825139085103,51.663,
+Si_groups 4x1,before,4,1,yes,-7.888825139094125,66.098,
+Si_groups_batches 1x4,after,4,1,yes,-7.888523980035004,145.320,
+Si_groups_batches 2x2,after,4,1,yes,-7.888523980453447,132.544,
+Si_groups_batches 1x4,before,4,1,yes,-7.888523980035007,137.939,
+Si_groups_batches 2x2,before,4,1,yes,-7.888523980453475,128.132,

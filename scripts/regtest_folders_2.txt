@@ -1,0 +1,5 @@
+QS/regtest-gw-realspace-kp
+QS/regtest-rpa-realspace-kp
+QS/regtest-cohsex
+QS/regtest-gw-realspace
+QS/regtest-gw-realspace-gamma

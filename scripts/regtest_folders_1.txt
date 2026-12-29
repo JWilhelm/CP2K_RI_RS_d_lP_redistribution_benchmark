@@ -1,0 +1,3 @@
+QS/regtest-kp-hfx-ri-rs
+QS/regtest-kp-hfx-ri-rs-admm
+QS/regtest-rpa-realspace-kp-forces
